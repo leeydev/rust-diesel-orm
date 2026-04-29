@@ -1,0 +1,5 @@
+[package]
+name = "rust-diesel-orm"
+version = "0.1.0"
+edition = "2021"
+description = "Professional Rust project: rust-diesel-orm"
